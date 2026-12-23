@@ -1,0 +1,6 @@
+1. What is the difference between Lift and Shift and Re-platforming in AWS?
+2. What happens if someone deletes an S3 bucket with versioning enabled?
+3. Can a Security Group deny traffic?
+4. What is the difference between CrashLoopBackOff and ImagePullBackOff?
+5. How do you restore a deleted Jenkins job without a backup?
+6. What is the difference between Jenkins Credentials and AWS Secrets Manager?
