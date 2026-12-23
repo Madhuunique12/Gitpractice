@@ -2,4 +2,6 @@
 
 When multiple developers are working on different feature branches, we generally use rebase to update our feature branches with the latest main branch changes. This helps maintain a clean and linear commit history.
 
-When integrating completed feature branches into the main branch, we use merge because it preserves the complete development history and provides better traceability.
+When integrating completed feature branches into the main branch, we use merge 
+jbchsjh 
+hecjec 
